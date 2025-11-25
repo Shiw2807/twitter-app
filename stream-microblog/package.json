@@ -1,0 +1,24 @@
+{
+  "name": "stream-microblog",
+  "version": "1.0.0",
+  "description": "Twitter-style microblog application using React Native (Expo) and Stream Feeds API",
+  "scripts": {
+    "dev": "concurrently \"npm run start:server --prefix server\" \"npm start --prefix client\"",
+    "start:server": "cd server && npm start",
+    "start:client": "cd client && npm start",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "seed": "cd server && npm run seed"
+  },
+  "keywords": [
+    "stream",
+    "microblog",
+    "twitter",
+    "react-native",
+    "expo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
